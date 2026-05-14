@@ -1,0 +1,1005 @@
+/* ========================================
+   WEDDING INVITATION - ELEGANT CSS STYLES
+   Royal Gold & Cream Theme with Floral Design
+   ======================================== */
+
+/* ========================================
+   GLOBAL STYLES & RESET
+   ======================================== */
+
+/* Reset default margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling with romantic gradient background */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 50%, #ffecd2 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Alternative romantic background pattern */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(circle at 20% 50%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(255, 182, 193, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ========================================
+   MAIN CONTAINER
+   ======================================== */
+
+/* Container to center and limit width of content */
+.container {
+    max-width: 900px;
+    width: 100%;
+    background: linear-gradient(to bottom, #fffef9, #fff8f0);
+    border-radius: 30px;
+    box-shadow: 
+        0 30px 80px rgba(0, 0, 0, 0.15),
+        0 0 0 1px rgba(218, 165, 32, 0.2),
+        inset 0 0 50px rgba(255, 215, 0, 0.05);
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+    animation: fadeInScale 0.8s ease-out;
+}
+
+/* Fade-in and scale animation for smooth appearance */
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/* ========================================
+   DECORATIVE BORDERS
+   ======================================== */
+
+/* Top and bottom decorative borders */
+.decorative-border {
+    height: 8px;
+    background: linear-gradient(90deg, 
+        transparent 0%, 
+        #d4af37 20%, 
+        #f4e5c3 40%, 
+        #d4af37 60%, 
+        #f4e5c3 80%, 
+        transparent 100%);
+    position: relative;
+}
+
+.top-border {
+    border-bottom: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+.bottom-border {
+    border-top: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+/* ========================================
+   HEADER SECTION
+   ======================================== */
+
+/* Header styling with elegant background */
+.header {
+    background: linear-gradient(135deg, #d4af37 0%, #f4e5c3 50%, #d4af37 100%);
+    padding: 60px 40px;
+    text-align: center;
+    position: relative;
+    border-bottom: 3px solid #c9a961;
+}
+
+/* Decorative pattern overlay */
+.header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(255, 255, 255, 0.05) 10px, rgba(255, 255, 255, 0.05) 20px);
+    pointer-events: none;
+}
+
+/* Floral heart icon at top */
+.floral-icon {
+    font-size: 2.5rem;
+    color: #8b0000;
+    margin-bottom: 20px;
+    animation: heartBeat 1.5s ease-in-out infinite;
+}
+
+@keyframes heartBeat {
+    0%, 100% { transform: scale(1); }
+    25% { transform: scale(1.1); }
+    50% { transform: scale(1); }
+}
+
+/* Couple names styling */
+.couple-names {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4.5rem;
+    font-weight: 400;
+    color: #8b0000;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    line-height: 1.2;
+    position: relative;
+    z-index: 1;
+}
+
+/* Ampersand styling */
+.ampersand {
+    font-size: 3.5rem;
+    color: #d4af37;
+    margin: 0 15px;
+    display: inline-block;
+    animation: rotate 3s ease-in-out infinite;
+}
+
+@keyframes rotate {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(10deg); }
+}
+
+/* Decorative divider with ring icon */
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.divider-line {
+    width: 80px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #8b0000, transparent);
+}
+
+.divider i {
+    font-size: 1.5rem;
+    color: #d4af37;
+    animation: spin 4s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Wedding date styling */
+.wedding-date {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #2c1810;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+/* Invitation message styling */
+.invitation-message {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.1rem;
+    color: #4a3728;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+/* ========================================
+   MAIN INVITATION CONTENT
+   ======================================== */
+
+/* Main content wrapper */
+.invitation-content {
+    padding: 50px 40px;
+}
+
+/* ========================================
+   QUOTE SECTION
+   ======================================== */
+
+/* Romantic quote section */
+.quote-section {
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 50px;
+    background: linear-gradient(135deg, rgba(255, 182, 193, 0.1), rgba(255, 215, 0, 0.1));
+    border-radius: 20px;
+    border: 2px dashed rgba(212, 175, 55, 0.3);
+    position: relative;
+}
+
+.quote-icon {
+    font-size: 1.5rem;
+    color: #d4af37;
+    opacity: 0.6;
+}
+
+.quote-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    color: #5a3e2b;
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+/* ========================================
+   COUPLE DETAILS SECTION
+   ======================================== */
+
+/* Couple details container */
+.couple-details {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 30px;
+    margin-bottom: 50px;
+    align-items: center;
+}
+
+/* Person card styling */
+.person-card {
+    background: linear-gradient(135deg, #fff 0%, #fffef9 100%);
+    padding: 40px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 
+        0 10px 30px rgba(0, 0, 0, 0.1),
+        inset 0 0 20px rgba(212, 175, 55, 0.05);
+    border: 2px solid rgba(212, 175, 55, 0.2);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Hover effect for person cards */
+.person-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 
+        0 20px 40px rgba(0, 0, 0, 0.15),
+        inset 0 0 30px rgba(212, 175, 55, 0.1);
+    border-color: #d4af37;
+}
+
+/* Decorative corner pattern */
+.person-card::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.1), transparent);
+    border-radius: 50%;
+}
+
+/* Card icon styling */
+.card-icon {
+    font-size: 3rem;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.card-icon i {
+    filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+/* Person title (The Bride/Groom) */
+.person-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: #8b0000;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Person name styling */
+.person-name {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.8rem;
+    color: #2c1810;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+/* Person info text */
+.person-info {
+    font-size: 0.95rem;
+    color: #6b5344;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+/* Parent names styling */
+.parent-names {
+    font-size: 1.05rem;
+    color: #4a3728;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+/* Heart divider between bride and groom */
+.heart-divider {
+    font-size: 2.5rem;
+    color: #ff69b4;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.2); opacity: 0.8; }
+}
+
+/* ========================================
+   EVENT DETAILS SECTION
+   ======================================== */
+
+/* Section header styling */
+.section-header {
+    text-align: center;
+    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.section-header i {
+    font-size: 2rem;
+    color: #d4af37;
+}
+
+.section-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #8b0000;
+    font-weight: 700;
+}
+
+/* Event details container */
+.event-details {
+    margin-bottom: 50px;
+}
+
+/* Event info grid */
+.event-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* Info card styling */
+.info-card {
+    background: linear-gradient(135deg, #fff8f0 0%, #ffffff 100%);
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    border-color: #d4af37;
+}
+
+/* Info icon styling */
+.info-icon {
+    font-size: 2.5rem;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.info-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: #8b0000;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.info-card p {
+    font-size: 1rem;
+    color: #5a3e2b;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+/* Highlight time styling */
+.highlight-time {
+    font-weight: 600;
+    color: #d4af37;
+    font-size: 1.1rem !important;
+    margin-top: 10px;
+}
+
+/* ========================================
+   RECEPTION SECTION
+   ======================================== */
+
+/* Reception section styling */
+.reception-section {
+    margin-bottom: 50px;
+}
+
+.reception-info {
+    display: flex;
+    justify-content: center;
+}
+
+.reception-card {
+    background: linear-gradient(135deg, #d4af37 0%, #f4e5c3 100%);
+    padding: 35px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border: 2px solid #c9a961;
+    max-width: 600px;
+    width: 100%;
+}
+
+.reception-card p {
+    font-size: 1.1rem;
+    color: #2c1810;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.reception-card p:last-child {
+    margin-bottom: 0;
+}
+
+.reception-card i {
+    color: #8b0000;
+    font-size: 1.2rem;
+    min-width: 20px;
+}
+
+.reception-card strong {
+    color: #5a3e2b;
+}
+
+/* ========================================
+   BLESSING SECTION
+   ======================================== */
+
+/* Blessing section styling */
+.blessing-section {
+    margin-bottom: 50px;
+}
+
+.blessing-card {
+    background: linear-gradient(135deg, rgba(255, 182, 193, 0.15), rgba(255, 215, 0, 0.15));
+    padding: 40px 35px;
+    border-radius: 20px;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    text-align: center;
+}
+
+.blessing-icon {
+    font-size: 2.5rem;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.blessing-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #8b0000;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* Family names grid */
+.family-names {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.family-column h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: #d4af37;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.family-column p {
+    font-size: 1rem;
+    color: #4a3728;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* ========================================
+   RSVP SECTION
+   ======================================== */
+
+/* RSVP section styling */
+.rsvp-section {
+    margin-bottom: 50px;
+    background: linear-gradient(135deg, #fff 0%, #fffef9 100%);
+    padding: 40px 35px;
+    border-radius: 20px;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.rsvp-text {
+    text-align: center;
+    font-size: 1.15rem;
+    color: #5a3e2b;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+/* Contact info grid */
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    background: rgba(212, 175, 55, 0.05);
+    border-radius: 12px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+    background: rgba(212, 175, 55, 0.1);
+    transform: translateX(5px);
+}
+
+.contact-item i {
+    font-size: 1.5rem;
+    color: #d4af37;
+    margin-top: 3px;
+}
+
+.contact-item p {
+    font-size: 0.95rem;
+    color: #4a3728;
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+
+.contact-item strong {
+    color: #8b0000;
+}
+
+/* ========================================
+   FINAL MESSAGE SECTION
+   ======================================== */
+
+/* Final message styling */
+.final-message {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 182, 193, 0.1));
+    border-radius: 20px;
+    border: 2px dashed rgba(212, 175, 55, 0.3);
+}
+
+.message-divider {
+    font-size: 2rem;
+    color: #d4af37;
+    margin-bottom: 25px;
+}
+
+.thank-you-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: #5a3e2b;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.signature {
+    margin-top: 25px;
+}
+
+.signature p {
+    font-size: 1rem;
+    color: #6b5344;
+    margin-bottom: 10px;
+}
+
+.signature-names {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    color: #8b0000;
+    font-weight: 400;
+}
+
+/* ========================================
+   FOOTER SECTION
+   ======================================== */
+
+/* Footer styling */
+.footer {
+    background: linear-gradient(135deg, #f4e5c3 0%, #d4af37 100%);
+    padding: 25px 20px;
+    text-align: center;
+    color: #2c1810;
+    font-size: 0.95rem;
+    border-top: 2px solid #c9a961;
+}
+
+.footer p {
+    margin-bottom: 8px;
+}
+
+.footer p:last-child {
+    margin-bottom: 0;
+}
+
+.footer-heart {
+    color: #ff69b4;
+    font-size: 0.9rem;
+    animation: heartBeat 1.5s ease-in-out infinite;
+}
+
+/* ========================================
+   FLOATING DECORATIVE HEARTS
+   ======================================== */
+
+/* Floating hearts animation */
+.floating-hearts {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.floating-hearts i {
+    position: absolute;
+    color: rgba(255, 105, 180, 0.3);
+    font-size: 1.5rem;
+    animation: float 15s infinite ease-in-out;
+}
+
+.heart-1 {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.heart-2 {
+    left: 30%;
+    animation-delay: 3s;
+}
+
+.heart-3 {
+    left: 70%;
+    animation-delay: 6s;
+}
+
+.heart-4 {
+    left: 90%;
+    animation-delay: 9s;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.6;
+    }
+    90% {
+        opacity: 0.6;
+    }
+    100% {
+        transform: translateY(-100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+/* Tablet devices (max-width: 768px) */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .container {
+        border-radius: 20px;
+    }
+
+    .header {
+        padding: 50px 30px;
+    }
+
+    .couple-names {
+        font-size: 3.5rem;
+    }
+
+    .ampersand {
+        font-size: 2.8rem;
+        margin: 0 10px;
+    }
+
+    .wedding-date {
+        font-size: 1.5rem;
+    }
+
+    .invitation-message {
+        font-size: 1rem;
+    }
+
+    .invitation-content {
+        padding: 40px 30px;
+    }
+
+    .couple-details {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .heart-divider {
+        transform: rotate(90deg);
+        margin: 10px 0;
+    }
+
+    .section-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .event-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .person-name {
+        font-size: 2.3rem;
+    }
+
+    .quote-text {
+        font-size: 1.15rem;
+    }
+}
+
+/* Mobile devices (max-width: 480px) */
+@media screen and (max-width: 480px) {
+    body {
+        padding: 15px 8px;
+    }
+
+    .container {
+        border-radius: 15px;
+    }
+
+    .header {
+        padding: 40px 20px;
+    }
+
+    .floral-icon {
+        font-size: 2rem;
+    }
+
+    .couple-names {
+        font-size: 2.8rem;
+    }
+
+    .ampersand {
+        font-size: 2.2rem;
+        margin: 0 8px;
+    }
+
+    .divider-line {
+        width: 50px;
+    }
+
+    .wedding-date {
+        font-size: 1.3rem;
+        letter-spacing: 1px;
+    }
+
+    .invitation-message {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .invitation-content {
+        padding: 30px 20px;
+    }
+
+    .quote-section {
+        padding: 30px 15px;
+        margin-bottom: 35px;
+    }
+
+    .quote-text {
+        font-size: 1.05rem;
+    }
+
+    .person-card {
+        padding: 30px 20px;
+    }
+
+    .person-name {
+        font-size: 2rem;
+    }
+
+    .card-icon {
+        font-size: 2.5rem;
+    }
+
+    .section-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .section-header h2 {
+        font-size: 1.6rem;
+    }
+
+    .section-header i {
+        font-size: 1.8rem;
+    }
+
+    .info-card {
+        padding: 25px 20px;
+    }
+
+    .info-card h4 {
+        font-size: 1.2rem;
+    }
+
+    .reception-card {
+        padding: 25px 20px;
+    }
+
+    .reception-card p {
+        font-size: 1rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .blessing-card {
+        padding: 30px 20px;
+    }
+
+    .blessing-card h3 {
+        font-size: 1.5rem;
+    }
+
+    .family-names {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .rsvp-section {
+        padding: 30px 20px;
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .final-message {
+        padding: 30px 15px;
+    }
+
+    .thank-you-text {
+        font-size: 1.1rem;
+    }
+
+    .signature-names {
+        font-size: 2rem;
+    }
+
+    .footer {
+        padding: 20px 15px;
+        font-size: 0.85rem;
+    }
+}
+
+/* Extra small devices (max-width: 360px) */
+@media screen and (max-width: 360px) {
+    .couple-names {
+        font-size: 2.3rem;
+    }
+
+    .ampersand {
+        font-size: 1.8rem;
+    }
+
+    .wedding-date {
+        font-size: 1.1rem;
+    }
+
+    .person-name {
+        font-size: 1.8rem;
+    }
+
+    .section-header h2 {
+        font-size: 1.4rem;
+    }
+
+    .quote-text {
+        font-size: 0.95rem;
+    }
+}
+
+/* ========================================
+   PRINT STYLES (Optional)
+   ======================================== */
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .container {
+        box-shadow: none;
+        max-width: 100%;
+    }
+
+    .floating-hearts {
+        display: none;
+    }
+
+    .person-card:hover,
+    .info-card:hover,
+    .contact-item:hover {
+        transform: none;
+    }
+}
